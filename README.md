@@ -12,6 +12,7 @@
 - **jazz** — `jazz-brain.html` · `jazz.music.brain`
 - **pompeii** — `pompeii-brain.html` · `pompeii.historical.brain`
 - **wow-signal** — `wow-signal-brain.html` · `wow-signal.space.brain`
+- **murmurations** — `murmurations-brain.html` · `murmurations.science.brain`
 
 ## 👪 The family
 
