@@ -11,6 +11,7 @@
 - **apollo11** — `apollo11-brain.html` · `apollo11.space.brain`
 - **jazz** — `jazz-brain.html` · `jazz.music.brain`
 - **pompeii** — `pompeii-brain.html` · `pompeii.historical.brain`
+- **wow-signal** — `wow-signal-brain.html` · `wow-signal.space.brain`
 
 ## 👪 The family
 
