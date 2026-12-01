@@ -13,6 +13,8 @@
 - **pompeii** — `pompeii-brain.html` · `pompeii.historical.brain`
 - **wow-signal** — `wow-signal-brain.html` · `wow-signal.space.brain`
 - **murmurations** — `murmurations-brain.html` · `murmurations.science.brain`
+- **tunguska** — `tunguska-brain.html` · `tunguska.science.brain`
+- **robert-johnson** — `robert-johnson-brain.html` · `robert-johnson.music.brain`
 
 ## 👪 The family
 
